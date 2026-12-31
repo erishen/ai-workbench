@@ -37,7 +37,7 @@ export enum Pattern {
 }
 
 // JSON Schema 示例 (用于主进程校验或前端序列化)
-const WorkflowSchemaExample = {
+export const WorkflowSchemaExample = {
   "id": "wf_001",
   "name": "翻译工作流",
   "nodes": [

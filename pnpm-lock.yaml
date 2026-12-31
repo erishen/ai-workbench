@@ -5,21 +5,22 @@ settings:
   excludeLinksFromLockfile: false
 
 overrides:
-  node-forge: 1.5.0
-  tar: 8.2.3
-  websocket-driver: 0.8.3
-  domutils: 4.1.0
-  undici: 6.29.1
-  postcss-selector-parser: 7.1.8
-  fast-uri: 3.1.9
-  css-what: 8.1.0
+  brace-expansion: 5.0.12
+  brace-expansion@1: 1.1.12
   cross-spawn: 7.1.1
+  css-what: 8.1.0
+  domutils: 4.1.0
+  fast-uri: 3.1.9
   follow-redirects: 1.16.2
   launch-editor: 2.14.2
-  brace-expansion: 5.0.12
+  node-forge: 1.5.0
+  postcss: ^8.5.35
+  postcss-selector-parser: 7.1.8
   semver: 7.8.6
   source-map-js: 1.2.2
-  postcss: ^8.5.35
+  tar: 8.2.3
+  undici: 6.29.1
+  websocket-driver: 0.8.3
 
 importers:
 
@@ -74,6 +75,12 @@ importers:
       electron-reload:
         specifier: 2.0.0-alpha.1
         version: 2.0.0-alpha.1
+      eslint:
+        specifier: 8.57.1
+        version: 8.57.1
+      eslint-config-react-app:
+        specifier: 7.0.1
+        version: 7.0.1(@babel/plugin-syntax-flow@7.29.17(@babel/core@7.29.21))(@babel/plugin-transform-react-jsx@7.29.17(@babel/core@7.29.21))(eslint@8.57.1)(jest@27.5.1)(typescript@5.9.3)
       wait-on:
         specifier: ^8.0.3
         version: 8.0.5
@@ -1937,6 +1944,9 @@ packages:
   babel-preset-react-app@10.1.0:
     resolution: {integrity: sha512-f9B1xMdnkCIqe+2dHrJsoQFRz7reChaAHE/65SdaykPklQqhme2WaC08oD3is77x9ff98/9EazAKFDZv5rFEQg==}
 
+  balanced-match@1.0.2:
+    resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
+
   balanced-match@4.0.4:
     resolution: {integrity: sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==}
     engines: {node: 18 || 20 || >=22}
@@ -1989,6 +1999,9 @@ packages:
   boolean@3.2.0:
     resolution: {integrity: sha512-d0II/GO9uf9lfUHH2BQsjxzRJZBdsjgsBiW4BvhWk/3qoKwQFjIDVN19PfX8F2D/r9PCMTtLWjYVCFrpeYUzsw==}
     deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
+
+  brace-expansion@1.1.12:
+    resolution: {integrity: sha512-9T9UjW3r0UW5c1Q7GTwllptXwhvYmEzFhzMfZ9H7FQWt+uZePjZPjBP/W1ZEyZ1twGWom5/56TF4lPcqjnDHcg==}
 
   brace-expansion@5.0.12:
     resolution: {integrity: sha512-YovQ3rzhaLMIrDjNDMkNS01tea93qhEhG5xy8f6+R0l+dw3Ki+5sCoIoI942iuLZTHWogWktgwVDhU09iNEimQ==}
@@ -2224,6 +2237,9 @@ packages:
   compression@1.8.2:
     resolution: {integrity: sha512-o8vI5RE5A6EVVOd9o41jKp41aJom+QTEO/Bx8MYNjexMo/Bv2WOjUfZr+aL0WnYSgymUy6zeguqLTsIhV0gMvQ==}
     engines: {node: '>= 0.8.0'}
+
+  concat-map@0.0.1:
+    resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
   concurrently@9.2.5:
     resolution: {integrity: sha512-YMZlvWrTPQEhjKp60XSmMGt60+pffbv6DyRnOMvVO98+J7aF8w8Ui9FhdcOwvSixc/kyR6SoVvmejcn/2lZBqg==}
@@ -8728,6 +8744,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
+  balanced-match@1.0.2: {}
+
   balanced-match@4.0.4: {}
 
   base64-js@1.5.1: {}
@@ -8788,6 +8806,11 @@ snapshots:
 
   boolean@3.2.0:
     optional: true
+
+  brace-expansion@1.1.12:
+    dependencies:
+      balanced-match: 1.0.2
+      concat-map: 0.0.1
 
   brace-expansion@5.0.12:
     dependencies:
@@ -9046,6 +9069,8 @@ snapshots:
       vary: 1.1.2
     transitivePeerDependencies:
       - supports-color
+
+  concat-map@0.0.1: {}
 
   concurrently@9.2.5:
     dependencies:
@@ -11554,7 +11579,7 @@ snapshots:
 
   minimatch@3.1.5:
     dependencies:
-      brace-expansion: 5.0.12
+      brace-expansion: 1.1.12
 
   minimatch@5.1.9:
     dependencies:

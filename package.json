@@ -52,7 +52,8 @@
     "eject": "react-scripts eject",
     "electron": "electron .",
     "dev": "concurrently -k -n WEB,ELECTRON \"cross-env BROWSER=none PORT=5190 react-scripts start\" \"wait-on tcp:5190 && cross-env ELECTRON_DEV_PORT=5190 electron .\"",
-    "dist": "electron-builder"
+    "dist": "electron-builder",
+    "lint": "eslint src --ext .js,.jsx,.ts,.tsx --max-warnings=0"
   },
   "eslintConfig": {
     "extends": [
@@ -79,25 +80,28 @@
     "electron-builder": "^24.13.3",
     "electron-is-dev": "^3.0.1",
     "electron-reload": "2.0.0-alpha.1",
+    "eslint": "8.57.1",
+    "eslint-config-react-app": "7.0.1",
     "wait-on": "^8.0.3"
   },
   "pnpm": {
     "overrides": {
-      "node-forge": "1.5.0",
-      "tar": "8.2.3",
-      "websocket-driver": "0.8.3",
-      "domutils": "4.1.0",
-      "undici": "6.29.1",
-      "postcss-selector-parser": "7.1.8",
-      "fast-uri": "3.1.9",
-      "css-what": "8.1.0",
+      "brace-expansion": "5.0.12",
+      "brace-expansion@1": "1.1.12",
       "cross-spawn": "7.1.1",
+      "css-what": "8.1.0",
+      "domutils": "4.1.0",
+      "fast-uri": "3.1.9",
       "follow-redirects": "1.16.2",
       "launch-editor": "2.14.2",
-      "brace-expansion": "5.0.12",
+      "node-forge": "1.5.0",
+      "postcss": "^8.5.35",
+      "postcss-selector-parser": "7.1.8",
       "semver": "7.8.6",
       "source-map-js": "1.2.2",
-      "postcss": "^8.5.35"
+      "tar": "8.2.3",
+      "undici": "6.29.1",
+      "websocket-driver": "0.8.3"
     }
   }
 }

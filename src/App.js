@@ -19,7 +19,7 @@ export default function App() {
   const ActiveComponent = activeModule ? activeModule.component : null;
 
   return (
-    <div className="layout">
+    <div className="layout" data-testid="app-shell">
       <Sidebar active={active} onSelect={setActive} />
       <main className="content">
         {active === 'settings' ? (
