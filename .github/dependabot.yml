@@ -4,7 +4,10 @@ updates:
     directory: /
     schedule:
       interval: weekly
-    open-pull-requests-limit: 5
+    # 这个仓已停放（本地在 individular-backup），且 dependabot 写不出带 overrides
+    # 的合法 pnpm 锁（--frozen-lockfile 报 LOCKFILE_CONFIG_MISMATCH），版本升级 PR
+    # 只会一直红着。0 关掉版本升级 PR；安全更新不受此限制，仍会照常提。
+    open-pull-requests-limit: 0
     groups:
       security:
         applies-to: security-updates
