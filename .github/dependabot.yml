@@ -21,6 +21,18 @@ updates:
         update-types: ["version-update:semver-major"]
       - dependency-name: electron
         update-types: ["version-update:semver-major"]
+      # 这些大版本需要手工迁移（undici 8 换了 fetch 层、dotenv 18 改了加载顺序、
+      # concurrently 10 与 jest-dom 8 / web-vitals 6 都有 API 变化），不做自动 PR
+      - dependency-name: undici
+        update-types: ["version-update:semver-major"]
+      - dependency-name: dotenv
+        update-types: ["version-update:semver-major"]
+      - dependency-name: concurrently
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@testing-library/jest-dom"
+        update-types: ["version-update:semver-major"]
+      - dependency-name: web-vitals
+        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: /
