@@ -42,7 +42,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-scripts": "5.0.1",
-    "undici": "^6.28.0",
+    "undici": "^8.14.1",
     "web-vitals": "^2.1.4"
   },
   "scripts": {
@@ -101,7 +101,7 @@
       "semver": "7.8.6",
       "source-map-js": "1.2.2",
       "tar": "8.2.3",
-      "undici": "6.29.1",
+      "undici": "8.14.1",
       "websocket-driver": "0.8.3"
     }
   }
